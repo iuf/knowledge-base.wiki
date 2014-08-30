@@ -1,0 +1,1 @@
+cgs is short for **c**entimeter-**g**ramm-**s**econd and means all sport competitions that can be measuered in either of this units.
