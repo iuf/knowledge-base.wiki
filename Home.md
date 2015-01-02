@@ -1,4 +1,4 @@
-# IUF Knowledge Bae
+# IUF Knowledge Base
 
 Welcome to the Knowledge-Base wiki!
 
