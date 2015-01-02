@@ -1,3 +1,5 @@
+# IUF Knowledge Bae
+
 Welcome to the Knowledge-Base wiki!
 
 This is the Unicycling Knowledge Base. The wiki dedicated to store knowledge around certain topics, such as rulebook discussions saved in a summarized format and also serves terminology.
