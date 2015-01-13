@@ -11,6 +11,8 @@ Finding appropriate time limits for individual, pair and group freestyle routine
 5. U15/15+ doesn't say anything about the competition experience of a rider (this is age-independent)
 6. At one competition a rider starts expert and on the next higher competition he starts age group
 7. Routines need the same amount of time to be comparable against each other
+8. Fair: Riders have same preparation conditions
+9. Unfair: Riders have different preparation conditions
 
 ## Solutions
 
@@ -40,6 +42,7 @@ Contra:
 * Not easy to create a routine for one season  (Fact #4, #6) 
 * Age Group and Expert are non-comparable (Fact #7)
 * Not challenging, you can put all your arsenal of moves into a 4 minute routine and even more
+* Unfair: Riders are given different preparation conditions (Fact #9)
 
 ### Solution 2: Shorten Duration (Still WIP!)
 
@@ -69,6 +72,7 @@ Contra:
 * Inappropriate relationship between individual/pair expert (4 minutes) and group routines (5 minutes)
 * Isn't targetting at experience/non-experienced riders
 * 3 Minutes probably too long for very young riders
+* Unfair: Riders turning 15 during the season are given different preparation conditions (Fact #9)
 
 ### Solution 3: One Time fits them all (Still WIP!)
 
@@ -91,9 +95,10 @@ Pro:
 * Appropriate relationship between individual/pair and group limits
 * Turning into an adult during a season doesn't force you to change your routine (Fact #4)
 * Negates the experience/non-experienced riders fact (#5)
+* Fair: All riders are given the same preparation conditions (Fact #8)
 
 Contra:
-* 3 Minutes probably too long for very young riders
+* 3 Minutes probably too long for very young/unexperienced riders
 
 ### Solution 4: One Time fits them all, except the youngsters (Still WIP!)
 
@@ -121,6 +126,7 @@ Contra:
 * Turning into an adult, you must add an additional minute during one season (Fact #4)
 * Juniors Age Group and expert routines aren't comparable (Fact #7)
 * Isn't targetting at experience/non-experienced at higher ages (Fact #5)
+* Unfair: Riders turning 15 during the season are given different preparation conditions (Fact #9)
 
 ## Current accepted Solution
 
